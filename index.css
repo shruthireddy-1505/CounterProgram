@@ -1,0 +1,25 @@
+#countLabel{
+    display: block;
+    text-align: center;
+    font-size: 150px;
+    font-family: Helvetica;
+}
+.Bt{
+    text-align: center;
+
+}
+.b{
+    padding:10px 20px;
+    background-color: rgb(118, 169, 191);
+    border: 2px solid rgb(109, 105, 105);
+    border-radius: 5px;
+    margin: 0px 5px;
+    color: aliceblue;
+    font-size: 18px;
+    font-weight: bold;
+    cursor:pointer;
+    transition: 0.25s;
+}
+.b:hover{
+    background-color: rgb(101, 101, 223);
+}
